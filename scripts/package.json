@@ -5,7 +5,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "web-features": "^3.46.0",
     "yargs": "^18.2.0"
   }
